@@ -1,0 +1,151 @@
+usubjid,trt,site,sex,age,weight_kg,ittfl,smoker
+SUBJ-001,Placebo,Cardiff,M,78.0,77.9,Y,Y
+SUBJ-002,Drug B,Leeds,F,77.0,80.6,Y,N
+SUBJ-003,Drug A,Cardiff,M,55.0,78.5,Y,N
+SUBJ-004,Drug A,Leeds,F,31.0,84.1,Y,N
+SUBJ-005,Drug A,Bristol,F,60.0,102.6,Y,N
+SUBJ-006,Drug B,Glasgow,M,58.0,-99.0,N,N
+SUBJ-007,Placebo,London,M,37.0,78.7,Y,N
+SUBJ-008,Drug B,Bristol,F,62.0,84.5,Y,N
+SUBJ-009,Placebo,Bristol,M,,86.1,Y,N
+SUBJ-010,Placebo,Glasgow,M,35.0,76.8,Y,N
+SUBJ-011,Drug A,Cardiff,F,66.0,57.4,N,N
+SUBJ-012,Drug B,Glasgow,F,37.0,86.6,Y,Y
+SUBJ-013,Drug B,Bristol,M,68.0,106.2,Y,Y
+SUBJ-014,Drug B,Bristol,M,51.0,60.5,Y,N
+SUBJ-015,Drug B,,M,30.0,94.1,Y,N
+SUBJ-016,Drug B,Cardiff,F,79.0,77.4,Y,N
+SUBJ-017,Drug A,Leeds,F,38.0,81.1,Y,N
+SUBJ-018,Placebo,London,F,60.0,67.3,Y,N
+SUBJ-019,Drug B,Leeds,F,39.0,77.3,Y,N
+SUBJ-020,Drug A,London,F,77.0,100.2,Y,N
+SUBJ-021,Drug A,London,M,67.0,90.2,Y,Y
+SUBJ-022,Drug A,London,M,71.0,106.3,Y,N
+SUBJ-023,Placebo,Glasgow,F,52.0,98.5,Y,N
+SUBJ-024,Drug B,Glasgow,F,53.0,88.1,Y,N
+SUBJ-025,Drug B,Glasgow,F,62.0,106.4,Y,N
+SUBJ-026,Drug A,Bristol,M,70.0,88.1,Y,Y
+SUBJ-027,Drug A,Glasgow,M,73.0,93.6,Y,N
+SUBJ-028,Drug B,London,M,30.0,77.8,Y,Y
+SUBJ-029,Drug A,Cardiff,M,63.0,82.9,Y,Y
+SUBJ-030,Drug A,Bristol,F,35.0,72.2,Y,N
+SUBJ-031,Drug A,Cardiff,F,44.0,95.9,Y,N
+SUBJ-032,Placebo,London,M,72.0,65.5,Y,N
+SUBJ-033,Placebo,Bristol,M,42.0,93.0,Y,N
+SUBJ-034,Drug A,Glasgow,F,70.0,79.3,Y,N
+SUBJ-035,Drug B,Bristol,M,53.0,98.4,Y,N
+SUBJ-036,Placebo,Bristol,F,41.0,92.5,Y,Y
+SUBJ-037,Drug B,London,F,47.0,107.5,Y,Y
+SUBJ-038,Drug B,Leeds,M,57.0,92.2,Y,N
+SUBJ-039,Placebo,Leeds,M,69.0,60.0,Y,N
+SUBJ-040,Drug A,Leeds,F,60.0,81.1,Y,Y
+SUBJ-041,Placebo,Glasgow,F,77.0,65.6,Y,N
+SUBJ-042,Drug B,Glasgow,M,74.0,74.7,Y,N
+SUBJ-043,Drug B,Glasgow,F,68.0,103.2,Y,Y
+SUBJ-044,Drug A,Leeds,F,60.0,90.9,Y,N
+SUBJ-045,Placebo,Cardiff,F,44.0,-99.0,Y,N
+SUBJ-046,Drug B,London,M,51.0,67.8,N,N
+SUBJ-047,Drug A,Leeds,F,36.0,82.5,Y,Y
+SUBJ-048,Drug B,London,F,49.0,65.0,Y,N
+SUBJ-049,Drug B,Leeds,M,77.0,72.6,Y,N
+SUBJ-050,Drug B,Cardiff,M,51.0,86.4,Y,N
+SUBJ-051,Drug B,Leeds,F,35.0,98.2,Y,N
+SUBJ-052,Placebo,Cardiff,M,63.0,90.5,Y,N
+SUBJ-053,Drug A,Bristol,M,79.0,49.9,Y,N
+SUBJ-054,Drug A,Glasgow,M,74.0,86.3,Y,N
+SUBJ-055,Drug A,Bristol,F,43.0,83.0,Y,N
+SUBJ-056,Placebo,Leeds,F,53.0,87.8,Y,Y
+SUBJ-057,Drug A,Glasgow,M,57.0,104.6,Y,Y
+SUBJ-058,Placebo,Cardiff,F,42.0,53.1,Y,N
+SUBJ-059,Drug B,Leeds,M,43.0,73.7,Y,N
+SUBJ-060,Drug B,Glasgow,F,42.0,90.3,Y,N
+SUBJ-061,Drug B,Leeds,F,80.0,59.9,Y,N
+SUBJ-062,Drug B,Glasgow,F,68.0,102.7,Y,N
+SUBJ-063,Drug A,Glasgow,M,72.0,87.2,Y,N
+SUBJ-064,Drug B,,F,71.0,93.9,Y,Y
+SUBJ-065,Drug A,Glasgow,M,78.0,74.0,Y,N
+SUBJ-066,Placebo,Leeds,F,35.0,93.4,Y,N
+SUBJ-067,Drug B,London,M,74.0,97.0,Y,N
+SUBJ-068,Drug A,London,M,33.0,85.3,Y,N
+SUBJ-069,Placebo,Bristol,M,54.0,85.3,Y,N
+SUBJ-070,Drug A,Cardiff,F,60.0,85.8,N,N
+SUBJ-071,Drug B,London,M,48.0,69.9,N,N
+SUBJ-072,Placebo,Bristol,F,37.0,79.9,Y,Y
+SUBJ-073,Drug A,Glasgow,M,39.0,79.9,Y,N
+SUBJ-074,Placebo,Leeds,M,72.0,87.4,Y,Y
+SUBJ-075,Drug B,Glasgow,F,46.0,96.0,Y,Y
+SUBJ-076,Drug A,Leeds,M,45.0,67.2,Y,Y
+SUBJ-077,Placebo,Cardiff,F,77.0,80.2,Y,N
+SUBJ-078,Placebo,Bristol,F,37.0,102.7,Y,N
+SUBJ-079,Drug A,Bristol,M,76.0,71.6,Y,N
+SUBJ-080,Drug B,London,M,76.0,70.5,Y,N
+SUBJ-081,Drug B,Bristol,M,60.0,84.8,Y,N
+SUBJ-082,Drug A,Cardiff,F,38.0,93.8,Y,N
+SUBJ-083,Placebo,London,F,37.0,82.2,Y,N
+SUBJ-084,Drug B,Glasgow,M,44.0,100.6,N,N
+SUBJ-085,Drug A,Bristol,M,59.0,94.0,Y,N
+SUBJ-086,Drug B,Glasgow,M,37.0,93.8,Y,Y
+SUBJ-087,Placebo,Glasgow,M,53.0,89.8,N,N
+SUBJ-088,Placebo,Bristol,F,35.0,114.6,Y,N
+SUBJ-089,Drug B,Leeds,F,57.0,-99.0,Y,N
+SUBJ-090,Drug B,Glasgow,M,31.0,54.0,Y,N
+SUBJ-091,Drug A,London,F,66.0,104.5,Y,N
+SUBJ-092,Drug B,Bristol,M,32.0,75.6,Y,N
+SUBJ-093,Drug B,London,M,39.0,83.5,Y,N
+SUBJ-094,Drug A,Glasgow,F,38.0,100.3,Y,Y
+SUBJ-095,Drug B,Glasgow,F,72.0,59.6,Y,N
+SUBJ-096,Placebo,London,F,32.0,64.5,Y,Y
+SUBJ-097,Placebo,Glasgow,M,51.0,59.6,N,N
+SUBJ-098,Drug B,Bristol,M,,70.9,Y,N
+SUBJ-099,Drug A,Glasgow,M,56.0,88.2,Y,N
+SUBJ-100,Placebo,London,M,64.0,89.3,Y,N
+SUBJ-101,Drug B,London,F,70.0,85.9,Y,N
+SUBJ-102,Placebo,Bristol,F,50.0,62.2,Y,N
+SUBJ-103,Drug B,London,M,72.0,49.7,Y,N
+SUBJ-104,Placebo,Leeds,F,46.0,82.8,Y,N
+SUBJ-105,Drug B,Glasgow,M,80.0,75.4,Y,N
+SUBJ-106,Drug B,London,F,55.0,88.4,Y,N
+SUBJ-107,Drug B,Glasgow,M,67.0,91.8,Y,N
+SUBJ-108,Drug A,London,M,74.0,83.9,Y,N
+SUBJ-109,Drug A,London,F,70.0,92.6,Y,Y
+SUBJ-110,Drug B,Bristol,M,73.0,85.2,Y,N
+SUBJ-111,Placebo,Glasgow,M,57.0,89.4,Y,Y
+SUBJ-112,Drug B,London,M,32.0,72.1,Y,N
+SUBJ-113,Drug A,Leeds,M,55.0,79.5,Y,N
+SUBJ-114,Drug A,Cardiff,M,39.0,84.8,Y,N
+SUBJ-115,Drug A,Cardiff,M,75.0,93.5,Y,N
+SUBJ-116,Drug A,Bristol,F,42.0,76.5,Y,Y
+SUBJ-117,Placebo,Bristol,F,41.0,89.3,Y,N
+SUBJ-118,Placebo,Leeds,M,42.0,78.3,Y,Y
+SUBJ-119,Placebo,Glasgow,M,62.0,80.4,Y,Y
+SUBJ-120,Placebo,Bristol,F,59.0,93.6,N,Y
+SUBJ-121,Drug A,,F,78.0,54.1,Y,Y
+SUBJ-122,Drug B,London,F,51.0,63.8,Y,N
+SUBJ-123,Drug A,London,F,44.0,61.2,Y,N
+SUBJ-124,Drug A,Cardiff,F,32.0,49.3,Y,N
+SUBJ-125,Drug B,Bristol,M,30.0,72.5,Y,Y
+SUBJ-126,Drug A,Bristol,M,49.0,92.5,Y,Y
+SUBJ-127,Placebo,Bristol,F,77.0,78.0,Y,N
+SUBJ-128,Drug B,Glasgow,F,56.0,84.8,N,Y
+SUBJ-129,Drug A,London,M,75.0,97.2,Y,N
+SUBJ-130,Drug A,London,F,35.0,100.6,Y,Y
+SUBJ-131,Drug A,Leeds,M,34.0,81.0,Y,N
+SUBJ-132,Drug A,Bristol,F,72.0,-99.0,Y,N
+SUBJ-133,Placebo,Glasgow,F,35.0,83.3,Y,N
+SUBJ-134,Drug A,Bristol,M,32.0,70.3,N,Y
+SUBJ-135,Drug B,Bristol,M,50.0,73.7,Y,Y
+SUBJ-136,Placebo,Cardiff,M,77.0,61.3,Y,N
+SUBJ-137,Drug A,London,F,65.0,69.6,Y,Y
+SUBJ-138,Placebo,Bristol,F,35.0,77.0,Y,N
+SUBJ-139,Drug A,Bristol,M,72.0,93.3,Y,N
+SUBJ-140,Drug A,Bristol,M,73.0,106.1,Y,N
+SUBJ-141,Drug B,Cardiff,F,70.0,62.6,Y,N
+SUBJ-142,Placebo,Leeds,M,76.0,87.5,N,N
+SUBJ-143,Placebo,Cardiff,M,42.0,67.4,Y,N
+SUBJ-144,Drug A,Leeds,M,79.0,88.6,Y,N
+SUBJ-145,Drug B,Bristol,F,46.0,80.2,Y,N
+SUBJ-146,Drug B,Bristol,F,70.0,56.4,N,Y
+SUBJ-147,Placebo,Cardiff,M,59.0,95.0,Y,N
+SUBJ-148,Placebo,Bristol,F,69.0,73.5,N,N
+SUBJ-149,Drug B,Leeds,F,62.0,74.5,Y,Y
+SUBJ-150,Placebo,London,M,62.0,67.0,Y,N
